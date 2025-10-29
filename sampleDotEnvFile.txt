@@ -1,0 +1,9 @@
+# Email Credentials (Gmail)
+EMAIL_ADDRESS=your-email@gmail.com
+EMAIL_PASSWORD=your-16-character-app-password   -> please read readme.md file to know, where to get this password for ur email 
+
+# Your Business Information
+MY_NAME=Your-FullName
+MY_PHONE=+91 9876543210
+MY_PORTFOLIO_URL=https://yourportfolio.com
+MY_LINKEDIN_URL=https://linkedin.com/in/yourprofile

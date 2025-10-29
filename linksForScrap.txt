@@ -1,0 +1,21 @@
+// Indian Business Directories
+'https://www.indiamart.com/impcat/software-development-services.html',
+'https://www.justdial.com/Delhi/Software-Companies/nct-10257053',
+'https://www.sulekha.com/digital-marketing-services/delhi',
+
+// Export-Import businesses (usually have emails)
+'https://www.exportersindia.com/indian-exporters/software.htm',
+'https://www.tradeindia.com/sellers/computer-software.html',
+
+// Professional services
+'https://www.99acres.com/real-estate-consultant-in-delhi-ffid',
+
+// B2B Marketplaces
+'https://www.tradeford.com/in/',
+
+// Startup directories
+'https://yourstory.com/companies',
+
+// Individual business websites (Examples - Replace with real ones)
+'https://www.infosys.com/about/contact-us.html',
+'https://www.techmahindra.com/en-in/contact-us/',

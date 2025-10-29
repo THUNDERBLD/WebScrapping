@@ -1,0 +1,19 @@
+{
+  "name": "webscrapping",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "scrape": "node scrape.js",
+    "send-mail": "node sendMails.js"
+  },
+  "type": "module",
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.3",
+    "nodemailer": "^7.0.10"
+  }
+}

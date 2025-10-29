@@ -1,0 +1,42 @@
+{
+  "scrapedAt": "2025-10-28T13:05:19.573Z",
+  "totalWebsites": 5,
+  "totalEmailsFound": 0,
+  "results": [
+    {
+      "website": "https://www.yellowpages.com/new-york-ny/restaurants",
+      "emails": [],
+      "pagesVisited": 1,
+      "duration": "0.18",
+      "timestamp": "2025-10-28T13:05:03.603Z"
+    },
+    {
+      "website": "https://www.localbakery.com",
+      "emails": [],
+      "pagesVisited": 1,
+      "duration": "1.13",
+      "timestamp": "2025-10-28T13:05:06.746Z"
+    },
+    {
+      "website": "https://www.smithplumbing.com",
+      "emails": [],
+      "pagesVisited": 1,
+      "duration": "2.08",
+      "timestamp": "2025-10-28T13:05:10.847Z"
+    },
+    {
+      "website": "https://www.johnsautoshop.com",
+      "emails": [],
+      "pagesVisited": 1,
+      "duration": "4.27",
+      "timestamp": "2025-10-28T13:05:17.131Z"
+    },
+    {
+      "website": "https://www.chamberofcommerce.com/united-states/new-york/manhattan",
+      "emails": [],
+      "pagesVisited": 1,
+      "duration": "0.43",
+      "timestamp": "2025-10-28T13:05:19.564Z"
+    }
+  ]
+}
